@@ -1,3 +1,5 @@
+rootProject.name = 'eventcooldowns'
+
 pluginManagement {
     repositories {
         maven { url = 'https://maven.fabricmc.net/' }
